@@ -1,5 +1,5 @@
-   0.068592305s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint: fingerprint error for os v0.1.0 (/home/oslab/rcore/os)/Check { test: false }/TargetInner { name: "os", doc: true, ..: with_path("/home/oslab/rcore/os/src/main.rs", Edition2024) }
-   0.068625579s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/oslab/rcore/os/target/riscv64gc-unknown-none-elf/debug/.fingerprint/os-f079ee2cda13c4b5/bin-os`
+   0.008401136s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint: fingerprint error for os v0.1.0 (/home/oslab/rcore/os)/Check { test: false }/TargetInner { name: "os", doc: true, ..: with_path("/home/oslab/rcore/os/src/main.rs", Edition2024) }
+   0.008433909s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/oslab/rcore/os/target/riscv64gc-unknown-none-elf/debug/.fingerprint/os-f079ee2cda13c4b5/bin-os`
 
 Caused by:
     No such file or directory (os error 2)
@@ -43,8 +43,8 @@ Stack backtrace:
   25: __libc_start_main_impl
              at ./csu/../csu/libc-start.c:392:3
   26: <unknown>
-   0.141002458s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint: fingerprint error for os v0.1.0 (/home/oslab/rcore/os)/Check { test: true }/TargetInner { name: "os", doc: true, ..: with_path("/home/oslab/rcore/os/src/main.rs", Edition2024) }
-   0.141016991s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/oslab/rcore/os/target/riscv64gc-unknown-none-elf/debug/.fingerprint/os-71e925a80123e3e5/test-bin-os`
+   0.061538616s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint: fingerprint error for os v0.1.0 (/home/oslab/rcore/os)/Check { test: true }/TargetInner { name: "os", doc: true, ..: with_path("/home/oslab/rcore/os/src/main.rs", Edition2024) }
+   0.061562368s  INFO prepare_target{force=false package_id=os v0.1.0 (/home/oslab/rcore/os) target="os"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/oslab/rcore/os/target/riscv64gc-unknown-none-elf/debug/.fingerprint/os-71e925a80123e3e5/test-bin-os`
 
 Caused by:
     No such file or directory (os error 2)
@@ -89,6 +89,5 @@ Stack backtrace:
              at ./csu/../csu/libc-start.c:392:3
   26: <unknown>
     Checking os v0.1.0 (/home/oslab/rcore/os)
-error: could not compile `os` (bin "os" test) due to 2 previous errors; 1 warning emitted
+error: could not compile `os` (bin "os" test) due to 1 previous error; 1 warning emitted
 warning: build failed, waiting for other jobs to finish...
-error: could not compile `os` (bin "os") due to 1 previous error; 1 warning emitted
